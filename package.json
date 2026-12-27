@@ -1,0 +1,35 @@
+{
+  "name": "local-pdf-redactor-forensic",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for forensic PDF metadata/XMP/annotation/text-stream auditing, EXIF stripping, and clean raster PDF verification.",
+  "main": "src/index.js",
+  "bin": {
+    "local-pdf-redactor-forensic": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "forensics",
+    "xmp",
+    "metadata",
+    "exif",
+    "privacy",
+    "security",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/pdf-redactor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/local-pdf-redactor-forensic.git"
+  },
+  "dependencies": {}
+}
